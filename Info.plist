@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Astrocat Invoice Studio</string>
+<key>CFBundleExecutable</key><string>Studio</string>
+<key>CFBundleIdentifier</key><string>de.astrocatcandy.invoice</string>
+<key>CFBundleIconFile</key><string>Logo</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>0.1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>
