@@ -1,0 +1,8 @@
+build/
+*.sqlite*
+*.pdf
+.env*
+.DS_Store
+*.app/
+*.zip
+Logo.png
